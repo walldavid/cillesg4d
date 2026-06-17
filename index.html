@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaelic for Dads — St. Colmcilles GAA</title>
+  <meta name="description" content="Dads and Lads at St. Colmcilles GAA, Bettystown and Piltown. Monday nights on the Astro — open to everyone. No refs, no pressure, no trophies. Just football.">
+
+  <!-- OpenGraph (WhatsApp / social sharing) -->
+  <meta property="og:title" content="Dads &amp; Lads — St. Colmcilles GAA">
+  <meta property="og:description" content="It's never too late. Join the craic every Monday night on the Astro in Piltown. No experience needed.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════════════════════════════ -->
+  <header class="site-header" role="banner">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="Go to top">
+        <span class="nav-brand__name">The Cilles</span>
+        <span class="nav-brand__sub">Gaelic for Dads</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#why-join">Why Join</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#sign-up" class="nav-cta">Get Involved</a>
+      </nav>
+
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile nav overlay -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#about">About</a>
+    <a href="#why-join">Why Join</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#sign-up" class="mobile-cta">Get Involved</a>
+  </nav>
+
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════════════
+         HERO
+    ════════════════════════════════════════════════════════════ -->
+    <section id="hero" class="hero-section" aria-labelledby="heroTitle">
+      <div class="hero-section__bg" aria-hidden="true"></div>
+      <div class="hero-section__ball" aria-hidden="true"></div>
+
+      <div class="container hero-section__content">
+        <p class="hero-section__kicker">St. Colmcilles GAA &middot; Bettystown / Piltown</p>
+
+        <h1 class="hero-section__title" id="heroTitle">
+          It's Never<br>
+          <em>Too Late.</em>
+        </h1>
+
+        <p class="hero-section__sub">
+          Dads &amp; Lads is back at the Cilles. Monday nights on the Astro are open
+          to everyone &mdash; no pressure, no refs, no trophies. Just football and the craic.
+        </p>
+
+        <div class="hero-section__cta-group">
+          <a href="#sign-up" class="btn btn--primary btn--lg">Get Involved</a>
+          <a href="#about" class="btn btn--ghost btn--lg">Find Out More</a>
+        </div>
+
+        <div class="hero-stats" aria-label="At a glance">
+          <div class="hero-stat">
+            <div class="hero-stat__num">All</div>
+            <div class="hero-stat__label">Anyone welcome to train</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat__num">Mon</div>
+            <div class="hero-stat__label">9&ndash;10pm on the Astro</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat__num">Try</div>
+            <div class="hero-stat__label">first session free, then join</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sentinel for IntersectionObserver nav scroll state -->
+      <div class="hero-section__sentinel" aria-hidden="true" style="position:absolute;bottom:0;height:1px;width:1px;pointer-events:none;"></div>
+
+      <div class="hero-section__scroll" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         ABOUT
+    ════════════════════════════════════════════════════════════ -->
+    <section id="about" class="section section--alt" aria-labelledby="aboutTitle">
+      <div class="container">
+
+        <div class="section-intro fade-in">
+          <p class="section-label">What Is It?</p>
+          <h2 id="aboutTitle">Gaelic for Dads at the Cilles</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-grid__text fade-in">
+            <p>
+              Also known as Dads &amp; Lads, Monday night training is open to everyone &mdash;
+              whether you played for years and hung up the boots, or never kicked a Gaelic ball in your
+              life. We don't care. Come along.
+            </p>
+            <p>
+              Running under St. Colmcilles GAA in Piltown/Bettystown, our Monday night sessions
+              are all about the love of the game. No league tables. No stress. No ego trips.
+              It's about getting out, getting moving, and being part of something.
+            </p>
+            <p>
+              The Cilles have a proud tradition of community &mdash; from the under-8s right up to the
+              seniors. Gaelic for Dads is that same spirit in action.
+            </p>
+            <p>
+              Part of the national <strong>GAA Dads &amp; Lads</strong> programme run by the GAA across
+              Ireland, every session is welcoming, inclusive, and &mdash; most importantly &mdash; good fun.
+            </p>
+
+            <div class="about-badge" style="margin-top:28px;">
+              <!-- Shield icon -->
+              <svg width="20" height="22" viewBox="0 0 20 22" fill="none" aria-hidden="true">
+                <path d="M10 1L2 5v6c0 4.4 3.4 8.5 8 9.5C14.6 19.5 18 15.4 18 11V5L10 1z"
+                      stroke="#2a9fd4" stroke-width="1.6" stroke-linejoin="round" fill="rgba(74,184,232,0.15)"/>
+              </svg>
+              Official GAA Dads &amp; Lads Programme
+            </div>
+          </div>
+
+          <div class="about-grid__image-placeholder fade-in">
+            <div style="border-radius:var(--radius-lg);overflow:hidden;height:100%;">
+              <img src="images/g4d_croker.jpg" alt="Cillies G4D lads at Croke Park"
+                   style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         WHY JOIN
+    ════════════════════════════════════════════════════════════ -->
+    <section id="why-join" class="section" aria-labelledby="whyTitle">
+      <div class="container">
+
+        <div class="section-intro text-center fade-in">
+          <p class="section-label">Why Get Involved</p>
+          <h2 id="whyTitle">What You'll Get Out Of It</h2>
+          <p class="section-lead" style="margin-top:12px;">
+            Six good reasons to lace up the boots again.
+          </p>
+        </div>
+
+        <div class="benefit-cards" role="list">
+
+          <!-- Card 1: Fitness -->
+          <article class="benefit-card fade-in" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <!-- Running figure -->
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <circle cx="18" cy="5" r="2.5" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M14 10l4 2-2 5 3 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 14l4-4 4 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 23l2-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Get Fit, Stay Active</h3>
+            <p>Regular exercise in a fun, social setting. No gym membership required &mdash; just yourself,
+            a pair of boots, and a GAA pitch.</p>
+          </article>
+
+          <!-- Card 2: Friends -->
+          <article class="benefit-card fade-in" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <!-- People -->
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <circle cx="10" cy="8" r="3" stroke="currentColor" stroke-width="1.7"/>
+                <circle cx="19" cy="8" r="3" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M4 22c0-4 2.7-6 6-6s6 2 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M19 16c2.5 0 5 1.5 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Friends &amp; Camaraderie</h3>
+            <p>Meet like-minded lads from around the club and community. The craic after training is
+            half the reason people keep coming back.</p>
+          </article>
+
+          <!-- Card 3: Love of the Game -->
+          <article class="benefit-card fade-in" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <!-- Heart / football -->
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 24s-9-6.5-9-12.5A5.5 5.5 0 0 1 14 7.5 5.5 5.5 0 0 1 23 11.5C23 17.5 14 24 14 24z"
+                      stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Love of the Game</h3>
+            <p>Whether you last played in your twenties or never played at all &mdash; the skills come
+            back fast. And it genuinely doesn't matter if they don't.</p>
+          </article>
+
+          <!-- Card 4: Wellbeing -->
+          <article class="benefit-card fade-in" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <!-- Head / mind -->
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <circle cx="14" cy="12" r="6" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M9 20c0 3 2.2 5 5 5s5-2 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M14 8v4l2.5 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Mind &amp; Wellbeing</h3>
+            <p>Getting outside, being active with others, having a proper laugh. The mental health
+            benefits of regular sport speak for themselves.</p>
+          </article>
+
+          <!-- Card 5: Club -->
+          <article class="benefit-card fade-in" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <!-- Shield/crest -->
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 2L3 7v7c0 5.5 4.7 10.5 11 12 6.3-1.5 11-6.5 11-12V7L14 2z"
+                      stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M10 14l3 3 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Be Part of the Cilles</h3>
+            <p>Stay connected to St. Colmcilles. Support the club that supports the community &mdash;
+            from U8s right up to the seniors.</p>
+          </article>
+
+          <!-- Card 6: No Pressure -->
+          <article class="benefit-card fade-in" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <!-- Equal / relaxed -->
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M7 11h14M7 17h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>No Pressure. Ever.</h3>
+            <p>Equal playing time. No selectors. No match reports. No scoreboard watching.
+            Just lads playing football for the love of it.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         HOW IT WORKS
+    ════════════════════════════════════════════════════════════ -->
+    <section id="how-it-works" class="section section--navy" aria-labelledby="howTitle">
+      <div class="container">
+
+        <div class="section-intro text-center fade-in">
+          <p class="section-label">The Format</p>
+          <h2 id="howTitle">Simple, Structured,<br>and Stress-Free</h2>
+          <p class="section-lead" style="margin-top:12px;">
+            Here's what a Monday night at the Astro looks like.
+          </p>
+        </div>
+
+        <div class="how-steps" role="list">
+          <div class="how-step fade-in" role="listitem">
+            <div class="how-step__num" aria-hidden="true">01</div>
+            <h3>Show Up &amp; Try It</h3>
+            <p>Come along any Monday at 9pm to see if it's for you. No kit requirements,
+            no commitment. If you love it, pick up a G4D membership through the club to fully join.</p>
+          </div>
+          <div class="how-step fade-in" role="listitem">
+            <div class="how-step__num" aria-hidden="true">02</div>
+            <h3>Warm Up Together</h3>
+            <p>Every session starts with a light warm-up and some ball-work. Completely
+            adaptable to your fitness level &mdash; take it at your own pace.</p>
+          </div>
+          <div class="how-step fade-in" role="listitem">
+            <div class="how-step__num" aria-hidden="true">03</div>
+            <h3>Play Football</h3>
+            <p>Small-sided games, skills drills, and scrimmages. Incidental contact only &mdash;
+            played in the right spirit at all times. Your knees will thank you.</p>
+          </div>
+          <div class="how-step fade-in" role="listitem">
+            <div class="how-step__num" aria-hidden="true">04</div>
+            <h3>Have the Craic</h3>
+            <p>We wrap up at 10pm. The social side is a huge part of what makes
+            Gaelic for Dads special &mdash; the best 60 minutes in your week.</p>
+          </div>
+        </div>
+
+        <div class="how-details">
+          <div class="how-detail-card fade-in">
+            <h4>When &amp; Where</h4>
+            <ul>
+              <li>Every Monday evening</li>
+              <li>9:00pm &ndash; 10:00pm</li>
+              <li>The Astro, Piltown, Bettystown, Co. Meath</li>
+              <li>St. Colmcilles GAA grounds</li>
+            </ul>
+          </div>
+          <div class="how-detail-card fade-in">
+            <h4>Who Can Join</h4>
+            <ul>
+              <li>Open to everyone &mdash; dads, lads, any age</li>
+              <li>All abilities welcome &mdash; complete beginners included</li>
+              <li>Lapsed players, club members, total newcomers</li>
+              <li>Age 40+ applies for official matches and blitzes only</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         GALLERY
+    ════════════════════════════════════════════════════════════ -->
+    <section id="gallery" class="section section--alt" aria-labelledby="galleryTitle">
+      <div class="container">
+
+        <div class="section-intro text-center fade-in">
+          <p class="section-label">The Lads in Action</p>
+          <h2 id="galleryTitle">See What It's All About</h2>
+        </div>
+
+        <div class="gallery-grid fade-in" aria-label="Photo gallery">
+
+          <!-- Featured tile (spans full height left) -->
+          <div style="grid-column:1;grid-row:1/3;border-radius:var(--radius-lg);overflow:hidden;position:relative;">
+            <img src="images/g4d.jpg" alt="Cillies G4D team — Victory after Dusk"
+                 style="width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;">
+          </div>
+
+          <!-- Session photos -->
+          <div style="border-radius:var(--radius-lg);overflow:hidden;">
+            <img src="images/session1.jpg" alt="Cillies G4D team photo with opposition clubs"
+                 style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;">
+          </div>
+
+          <div style="border-radius:var(--radius-lg);overflow:hidden;">
+            <img src="images/session2.jpg" alt="G4D action — in-play on the pitch"
+                 style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;">
+          </div>
+
+          <div style="border-radius:var(--radius-lg);overflow:hidden;">
+            <img src="images/session3.jpg" alt="G4D action — player carrying the ball"
+                 style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;">
+          </div>
+
+          <div style="border-radius:var(--radius-lg);overflow:hidden;">
+            <img src="images/session4.jpg" alt="G4D action — wide shot of play in progress"
+                 style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;">
+          </div>
+
+        </div>
+
+        <p class="gallery-note fade-in">
+          Official GAA Dads &amp; Lads promotional assets (logos, posters, social templates) available at
+          <a href="https://learning.gaa.ie/dadsandladsresources" target="_blank" rel="noopener noreferrer">
+            learning.gaa.ie/dadsandladsresources
+          </a>
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         SIGN UP
+    ════════════════════════════════════════════════════════════ -->
+    <section id="sign-up" class="section" aria-labelledby="signupTitle">
+      <div class="container">
+        <div class="signup-inner">
+
+          <!-- Copy -->
+          <div class="signup-inner__copy fade-in">
+            <p class="section-label">Join Up</p>
+            <h2 id="signupTitle">Ready to Get Back<br>on the Pitch?</h2>
+            <p>
+              Drop us your details and we'll be in touch with everything you need to know.
+              No commitment required &mdash; just come along and give it a go. You'll be
+              glad you did.
+            </p>
+            <ul class="signup-reassurances" aria-label="Key facts">
+              <li>Come along to try it — first session free</li>
+              <li>Membership purchased through the club to fully join</li>
+              <li>No experience needed</li>
+            </ul>
+
+            <div style="margin-top:32px; padding:20px 24px; background:var(--bg); border-radius:var(--radius-lg); border:1px solid var(--border); display:flex; flex-direction:column; gap:14px;">
+              <div>
+                <p style="font-family:var(--font-head); font-weight:700; font-size:1.05rem; color:var(--navy); margin-bottom:4px;">
+                  Monday Nights on the Astro
+                </p>
+                <p style="color:var(--text-muted); font-size:0.95rem;">
+                  9:00pm &ndash; 10:00pm &middot; Piltown, Bettystown, Co. Meath
+                </p>
+              </div>
+              <div style="border-top:1px solid var(--border); padding-top:14px; display:flex; flex-direction:column; gap:8px;">
+                <a href="https://www.facebook.com/CillesG4DLads/" target="_blank" rel="noopener noreferrer"
+                   style="display:flex;align-items:center;gap:10px;color:var(--navy-mid);font-size:0.92rem;font-weight:600;font-family:var(--font-head);">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                  </svg>
+                  Cilles G4D Lads on Facebook
+                </a>
+                <a href="tel:0876292144"
+                   style="display:flex;align-items:center;gap:10px;color:var(--navy-mid);font-size:0.92rem;font-weight:600;font-family:var(--font-head);">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6.29 6.29l1.62-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                  087&ndash;629 2144
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="signup-inner__form fade-in">
+            <form id="signupForm" class="signup-form" novalidate>
+
+              <div class="form-group" id="group-name">
+                <label for="name">Your Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name"
+                       placeholder="e.g. Seamus Murphy"
+                       autocomplete="name" required>
+                <p class="form-field-error" role="alert">Please enter your name.</p>
+              </div>
+
+              <div class="form-group" id="group-email">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email"
+                       placeholder="e.g. seamus@example.com"
+                       autocomplete="email" required>
+                <p class="form-field-error" role="alert">Please enter a valid email address.</p>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone <span style="font-weight:400;color:var(--text-faint)">(optional)</span></label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="e.g. 087 123 4567"
+                       autocomplete="tel">
+              </div>
+
+              <div class="form-group">
+                <label for="experience">Your Background</label>
+                <select id="experience" name="experience">
+                  <option value="">&#8212; Select one &#8212;</option>
+                  <option value="played-years">Played for years, now lapsed</option>
+                  <option value="played-bit">Played a bit when younger</option>
+                  <option value="never-played">Never played Gaelic football</option>
+                  <option value="current-member">Current club member</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Anything else? <span style="font-weight:400;color:var(--text-faint)">(optional)</span></label>
+                <textarea id="message" name="message"
+                          placeholder="Questions, comments, or just to say hi&hellip;"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--full" id="submitBtn">
+                Send Me Info
+              </button>
+
+
+              <div class="form-status" id="formStatus" role="alert" aria-live="polite"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <!-- CSS shield crest -->
+          <div class="footer__crest" aria-hidden="true">
+            <svg width="48" height="52" viewBox="0 0 48 52" fill="none">
+              <path d="M24 2L3 11v14c0 11 9.5 20.5 21 24.5C35.5 45.5 45 36 45 25V11L24 2z"
+                    fill="rgba(74,184,232,0.15)" stroke="#4ab8e8" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M16 28l5 5 11-11" stroke="#4ab8e8" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <p class="footer__name">St. Colmcilles GAA</p>
+          <p class="footer__tagline">Naomh Colmcille &middot; Piltown / Bettystown &middot; Co. Meath</p>
+        </div>
+
+        <!-- Nav links -->
+        <nav class="footer__links" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#why-join">Why Join</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#sign-up">Sign Up</a>
+        </nav>
+
+        <!-- Contact -->
+        <div>
+          <h4 style="font-family:var(--font-head);font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--sky);margin-bottom:14px;">Get in Touch</h4>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <a href="https://www.facebook.com/CillesG4DLads/" target="_blank" rel="noopener noreferrer"
+               style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.72);font-size:0.9rem;transition:color 0.2s;"
+               onmouseover="this.style.color='#4ab8e8'" onmouseout="this.style.color='rgba(255,255,255,0.72)'">
+              <!-- Facebook icon -->
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+              Cilles G4D Lads
+            </a>
+            <a href="tel:0876292144"
+               style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.72);font-size:0.9rem;transition:color 0.2s;"
+               onmouseover="this.style.color='#4ab8e8'" onmouseout="this.style.color='rgba(255,255,255,0.72)'">
+              <!-- Phone icon -->
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6.29 6.29l1.62-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              087&ndash;629&nbsp;2144
+            </a>
+          </div>
+        </div>
+
+        <!-- GAA credit -->
+        <div>
+          <p class="footer__gaa">
+            Part of the official
+            <a href="https://learning.gaa.ie/DadsandLads" target="_blank" rel="noopener noreferrer">
+              GAA Dads &amp; Lads
+            </a>
+            programme
+          </p>
+        </div>
+
+      </div>
+
+      <p class="footer__bottom">
+        &copy; 2026 St. Colmcilles Gaelic for Dads &middot; Bettystown, Co. Meath
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#hero" class="back-to-top" aria-label="Back to top">&#8593;</a>
+
+  <script src="main.js"></script>
+</body>
+</html>
