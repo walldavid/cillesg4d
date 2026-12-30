@@ -1,5 +1,7 @@
 # Cilles GFD — Gaelic for Dads
 
+Start each session with [AGENTS.md](AGENTS.md) and [STATUS.md](STATUS.md). Follow the shared documentation workflow there.
+
 Recruitment website for the Gaelic for Dads group at St. Colmcilles GAA, Bettystown/Piltown, Co. Meath.
 
 ## Deployment
@@ -13,11 +15,7 @@ gcloud storage buckets add-iam-policy-binding gs://cilles-gfd \
   --member=allUsers --role=roles/storage.objectViewer
 ```
 
-**Deploy:**
-```bash
-bash deploy.sh
-```
-Live URL: https://storage.googleapis.com/cilles-gfd/index.html
+**Publishing:** Follow [SETUP.md](SETUP.md). The existing deploy script can copy internal files.
 
 ## Tech Stack
 - Static HTML/CSS/JS — no build step, no frameworks, no npm
@@ -33,11 +31,8 @@ Live URL: https://storage.googleapis.com/cilles-gfd/index.html
 - The Astro, Piltown, Bettystown, Co. Meath
 
 ## Form
-- Currently shows a placeholder note — no backend submission
-- To enable submissions, either:
-  - Add Formspree: set `<form action="https://formspree.io/f/YOURCODE" method="POST">`
-  - Remove the `.preventDefault()` call in main.js form handler
-  - Free tier at formspree.io handles up to 50 submissions/month
+
+[The form](index.html) is validated by [main.js](main.js), which posts JSON to [the notification function](functions/notify/index.js). It checks name and email and uses Nodemailer. Both Cilles sites post JSON to the same cilles-gfd-notify endpoint. The club site sends the enquiry reason as `experience`. Keep that field compatible with the recruitment form and check both callers before changing the handler.
 
 ## Adding Photos
 1. Add photo files to the `/images/` folder
